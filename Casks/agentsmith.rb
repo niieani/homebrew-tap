@@ -1,6 +1,6 @@
 cask "agentsmith" do
-  version "0.3.0"
-  sha256 "735ee4c1838629530866f4ad2479afeb35f4852a793731e63d439ff38799f036"
+  version "1.0.1"
+  sha256 "faf92926e6a0b056b649976b8993882846edcdce720402ee41214ce998473452"
 
   url "https://github.com/niieani/agentsmith/releases/download/v#{version}/agentsmith_#{version}_darwin_arm64.tar.gz"
   name "agentsmith"
