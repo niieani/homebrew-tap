@@ -1,6 +1,6 @@
 cask "phomemo-printer" do
-  version "0.1.0"
-  sha256 "553e436655c8e960c3b67cfdb80501de691775e9ab433ec62779aaaafb3f2caf"
+  version "0.2.0"
+  sha256 "9597e4e3a87e3106c47963dcd7fd117ddc326d43fecc76e1ea9384ba0a4f8d05"
 
   url "https://github.com/niieani/phomemo-cli/releases/download/v#{version}/Phomemo-Printer_#{version}_macOS.zip"
   name "Phomemo Printer"
