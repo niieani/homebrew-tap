@@ -8,7 +8,7 @@ cask "bb-menubar" do
   homepage "https://github.com/niieani/bb-project"
 
   depends_on cask: "bb"
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "BBMenuBar.app"
 
