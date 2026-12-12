@@ -18,15 +18,18 @@ cask "caara" do
   desc "OpenAI-compatible Responses API wrapper for local code agents"
   homepage "https://github.com/niieani/caara"
 
+  installer script: {
+    executable: "caara",
+    args:       ["install-service"],
+    sudo:       false,
+  }
   binary "caara"
 
-  postflight do
-    system_command "#{staged_path}/caara", args: ["install-service"], sudo: false
-  end
-
-  uninstall_preflight do
-    system_command "#{staged_path}/caara", args: ["uninstall-service"], sudo: false
-  end
+  uninstall script: {
+    executable: "caara",
+    args:       ["uninstall-service"],
+    sudo:       false,
+  }
 
   zap trash: [
     "~/.config/caara",
