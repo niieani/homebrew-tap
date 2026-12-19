@@ -1,9 +1,9 @@
 class Crabex < Formula
   desc "Route models and inspect context inside Codex"
   homepage "https://github.com/niieani/crabex"
-  url "https://github.com/niieani/crabex/releases/download/v1.2.0/crabex-1.2.0.tgz"
-  version "1.2.0"
-  sha256 "cd9894ef64677233cc091fe86e7c77c1906669d292c156e503acfd2c675bd506"
+  url "https://github.com/niieani/crabex/releases/download/v1.2.1/crabex-1.2.1.tgz"
+  version "1.2.1"
+  sha256 "4ceafc2311aa0a3098b29706e1890eba45b54361807f6fc1da3e00cf4d930599"
   license "MIT"
 
   depends_on "oven-sh/bun/bun"
